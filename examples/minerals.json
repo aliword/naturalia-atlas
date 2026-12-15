@@ -1,0 +1,232 @@
+[
+  {
+    "id": "minerals-diamond",
+    "slug": "minerals-diamond",
+    "domain": "earth",
+    "channel": "minerals-rocks",
+    "nameZh": "金刚石",
+    "nameEn": "Diamond",
+    "aliases": [
+      "钻石"
+    ],
+    "scientificName": "C",
+    "taxonomy": {
+      "category": {
+        "zh": "自然元素",
+        "latin": "Native elements"
+      },
+      "group": {
+        "zh": "金刚石族",
+        "latin": "Diamond"
+      },
+      "series": {
+        "zh": "未细分",
+        "latin": "Unspecified"
+      },
+      "species": {
+        "zh": "金刚石",
+        "latin": "Diamond"
+      },
+      "variety": {
+        "zh": "未分变种",
+        "latin": "Unspecified"
+      }
+    },
+    "conservationStatus": {
+      "iucn": "NA"
+    },
+    "safetyWarning": {
+      "level": "none",
+      "message": ""
+    },
+    "summary": "金刚石晶面上可见三角形蚀像，微小的凹坑反映了晶格对称性。",
+    "description": [
+      "碳原子形成三维共价网络，赋予它极高的抗刻划能力。但晶体仍可能沿特定方向劈裂。"
+    ],
+    "gallery": [
+      {
+        "url": "/diamond0.webp",
+        "type": "标本",
+        "caption": "晶面三角形蚀像",
+        "credit": {
+          "url": "https://commons.wikimedia.org/wiki/File:Diamond_face_trigons_scale.jpg",
+          "by": "Gump Stump",
+          "license": "CC BY-SA 3.0"
+        }
+      }
+    ],
+    "distribution": {
+      "regions": [
+        "南非",
+        "博茨瓦纳"
+      ],
+      "habitat": [
+        "金伯利岩"
+      ],
+      "range": "典型产状 · 金伯利岩"
+    },
+    "season": "",
+    "phenology": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subspeciesIds": [],
+    "similarSpeciesIds": [],
+    "comparisonProfile": {
+      "辨识要点": "八面体或菱形十二面体，无色条痕",
+      "条痕": "无色",
+      "光泽": "金刚"
+    },
+    "references": [
+      {
+        "label": "Handbook of Mineralogy · Diamond",
+        "url": "https://www.handbookofmineralogy.org/pdfs/diamond.pdf"
+      },
+      {
+        "label": "相关资料 · Diamond",
+        "url": "https://en.wikipedia.org/wiki/Diamond"
+      }
+    ],
+    "metric": {
+      "label": "莫氏硬度上限",
+      "value": 10,
+      "unit": "级"
+    },
+    "kind": "geology",
+    "specifics": {
+      "化学式": "C",
+      "晶系": "等轴晶系",
+      "晶习": "八面体或菱形十二面体",
+      "莫氏硬度": [
+        10,
+        10
+      ],
+      "相对密度": "3.52",
+      "光泽": "金刚",
+      "透明度": "透明至不透明",
+      "条痕": "无色",
+      "解理与断口": "四组完全八面体解理",
+      "紫外荧光": "可发蓝光，也可无反应",
+      "伴生矿物": "石榴子石、镁橄榄石",
+      "著名产地": "南非、博茨瓦纳"
+    }
+  },
+  {
+    "id": "minerals-granite",
+    "slug": "minerals-granite",
+    "domain": "earth",
+    "channel": "minerals-rocks",
+    "nameZh": "花岗岩",
+    "nameEn": "Granite",
+    "aliases": [
+      "花岗石"
+    ],
+    "scientificName": "Granite",
+    "taxonomy": {
+      "category": {
+        "zh": "火成岩",
+        "latin": "Igneous"
+      },
+      "group": {
+        "zh": "深成岩",
+        "latin": "Plutonic"
+      },
+      "series": {
+        "zh": "未细分",
+        "latin": "Unspecified"
+      },
+      "species": {
+        "zh": "花岗岩",
+        "latin": "Granite"
+      },
+      "variety": {
+        "zh": "未分变种",
+        "latin": "Unspecified"
+      }
+    },
+    "conservationStatus": {
+      "iucn": "NA"
+    },
+    "safetyWarning": {
+      "level": "none",
+      "message": ""
+    },
+    "summary": "肉眼能分辨浅色长石、半透明石英和深色云母，颗粒相互嵌合。",
+    "description": [
+      "缓慢结晶给矿物留下充分生长时间。商业石材的花岗石名称涵盖更广，岩石学定名还要检查矿物比例。"
+    ],
+    "gallery": [
+      {
+        "url": "/granite0.webp",
+        "type": "标本",
+        "caption": "花岗岩 · 结构观察",
+        "credit": {
+          "url": "https://commons.wikimedia.org/wiki/File:Bianco_Sardo_Granit_mit_polierter_Oberfl%C3%A4che.jpg",
+          "by": "The stone gate",
+          "license": "CC BY-SA 4.0"
+        }
+      }
+    ],
+    "distribution": {
+      "regions": [
+        "中国黄山",
+        "美国优胜美地"
+      ],
+      "habitat": [
+        "深成岩"
+      ],
+      "range": "花岗质岩浆在地下缓慢冷却"
+    },
+    "season": "",
+    "phenology": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subspeciesIds": [],
+    "similarSpeciesIds": [],
+    "comparisonProfile": {
+      "辨识要点": "粗粒显晶，多种矿物镶嵌",
+      "矿物组成": "石英、长石、黑云母等",
+      "构造": "块状"
+    },
+    "references": [
+      {
+        "label": "USGS · 地质术语",
+        "url": "https://pubs.usgs.gov/gip/acidrain/glossary.html"
+      },
+      {
+        "label": "资料与文献 · Granite",
+        "url": "https://en.wikipedia.org/wiki/Granite"
+      }
+    ],
+    "kind": "rock",
+    "specifics": {
+      "岩类": "火成岩",
+      "矿物组成": "石英、长石、黑云母等",
+      "结构": "粗粒显晶，多种矿物镶嵌",
+      "构造": "块状",
+      "成因": "花岗质岩浆在地下缓慢冷却",
+      "典型产地": "中国黄山、美国优胜美地"
+    }
+  }
+]

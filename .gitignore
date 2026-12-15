@@ -1,0 +1,11 @@
+node_modules
+dist
+cache
+*.log
+output
+.playwright-cli
+tmp.htm
+check.jpg
+__pycache__/
+*.pyc
+

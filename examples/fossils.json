@@ -1,0 +1,137 @@
+[
+  {
+    "id": "fossils-mammoth",
+    "slug": "fossils-mammoth",
+    "domain": "earth",
+    "channel": "fossils",
+    "nameZh": "真猛犸象",
+    "nameEn": "Mammuthus primigenius",
+    "aliases": [
+      "长毛猛犸象",
+      "Mammuthus"
+    ],
+    "scientificName": "Mammuthus primigenius",
+    "taxonomy": {
+      "era": {
+        "zh": "新生代",
+        "latin": "Cenozoic"
+      },
+      "period": {
+        "zh": "第四纪",
+        "latin": "Quaternary"
+      },
+      "epoch": {
+        "zh": "更新世至全新世",
+        "latin": "Pleistocene–Holocene"
+      },
+      "kingdom": {
+        "zh": "动物界",
+        "latin": "Animalia"
+      },
+      "phylum": {
+        "zh": "脊索动物门",
+        "latin": "Chordata"
+      },
+      "class": {
+        "zh": "哺乳纲",
+        "latin": "Mammalia"
+      },
+      "order": {
+        "zh": "长鼻目",
+        "latin": "Proboscidea"
+      },
+      "family": {
+        "zh": "象科",
+        "latin": "Elephantidae"
+      },
+      "genus": {
+        "zh": "猛犸象属",
+        "latin": "Mammuthus"
+      },
+      "species": {
+        "zh": "真猛犸象",
+        "latin": "Mammuthus primigenius"
+      }
+    },
+    "conservationStatus": {
+      "iucn": "NA"
+    },
+    "safetyWarning": {
+      "level": "none",
+      "message": ""
+    },
+    "summary": "冻土让毛发、皮肤甚至胃内容物得以保存，补足了骨骼无法记录的生活细节。",
+    "description": [
+      "高冠臼齿有多条平行的釉质脊，适合研磨粗硬草本。少数岛屿种群一直延续到全新世。"
+    ],
+    "gallery": [
+      {
+        "url": "/mammoth0.webp",
+        "type": "标本",
+        "caption": "装架骨骼",
+        "credit": {
+          "url": "https://commons.wikimedia.org/wiki/File:Siegsdorfer_Mammut.jpg",
+          "by": "Lou.gruber",
+          "license": "Public domain"
+        }
+      }
+    ],
+    "distribution": {
+      "regions": [
+        "欧亚大陆",
+        "北美洲"
+      ],
+      "habitat": [
+        "寒冷草原"
+      ],
+      "range": "西伯利亚更新统及北极岛屿沉积"
+    },
+    "season": "",
+    "phenology": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subspeciesIds": [],
+    "similarSpeciesIds": [],
+    "comparisonProfile": {
+      "辨识要点": "向内弯曲的长门齿和高冠板状臼齿",
+      "地质时期": "第四纪",
+      "保存方式": "骨骼、臼齿及冻土遗体"
+    },
+    "references": [
+      {
+        "label": "史密森尼 · 猛犸象标本",
+        "url": "https://naturalhistory.si.edu/object/nmnhpaleobiology_3447777"
+      },
+      {
+        "label": "国际地层委员会 · 年代表",
+        "url": "https://stratigraphy.org/chart"
+      },
+      {
+        "label": "文献索引 · Mammuthus",
+        "url": "https://en.wikipedia.org/wiki/Woolly_mammoth"
+      }
+    ],
+    "kind": "fossil",
+    "specifics": {
+      "年代": [
+        0.4,
+        0.004
+      ],
+      "地层": "西伯利亚更新统及北极岛屿沉积",
+      "保存类型": "骨骼、臼齿及冻土遗体",
+      "古生态": "寒冷草原",
+      "形态": "向内弯曲的长门齿和高冠板状臼齿"
+    }
+  }
+]
