@@ -11,7 +11,15 @@ import {
   Columns2,
   ArrowUpRight,
 } from "lucide-react";
-import { byId, pathOf, rankKey, comparison } from "../data";
+import {
+  byId,
+  pathOf,
+  rankKey,
+  comparison,
+  dossier,
+  isSubspecies,
+  parentSpeciesOf,
+} from "../data";
 import { displayChannels, dangers } from "../data/channels";
 import { Shelf, Save, Badge, Heading } from "../components/common";
 import { Gallery } from "../components/Gallery";
@@ -59,7 +67,9 @@ export default function Detail() {
       </section>
     );
   const w = e.safetyWarning,
-    inList = ids.includes(e.id);
+    inList = ids.includes(e.id),
+    parent = parentSpeciesOf(e),
+    sub = isSubspecies(e);
   function add() {
     if (!e) return;
     if (inList) {
@@ -121,7 +131,10 @@ export default function Detail() {
         </div>
         <section className="label panel">
           <div className="flex justify-between gap-3 items-center">
-            <div className="kicker">{displayChannels[e.channel][2]}</div>
+            <div className="kicker">
+              {displayChannels[e.channel][2]}
+              {sub ? " · SUBSPECIES" : ""}
+            </div>
             <Save e={e} />
           </div>
           <h1>{e.nameZh}</h1>
@@ -129,7 +142,21 @@ export default function Detail() {
           <p className="mt-2 text-sm">
             {[e.nameEn, ...e.aliases].filter(Boolean).join(" · ")}
           </p>
+          {parent && (
+            <p className="mt-2 text-sm">
+              <small>隶属物种：</small>
+              <Link className="link" to={dossier(parent)}>
+                {parent.nameZh}（<i>{parent.scientificName}</i>） →
+              </Link>
+            </p>
+          )}
           <div className="flex flex-wrap gap-2 mt-5">
+            {sub && <span className="tag">亚种</span>}
+            {e.subspeciesIds.length > 0 && (
+              <a className="tag" href="#subspecies">
+                含 {e.subspeciesIds.length} 个亚种 ↓
+              </a>
+            )}
             <Badge e={e} />
             {e.conservationStatus.national && (
               <span className="tag">{e.conservationStatus.national}</span>
@@ -234,7 +261,10 @@ export default function Detail() {
         <Science e={e} />
       </div>
       {related.length >= 2 && (
-        <section className="section">
+        <section
+          className="section"
+          id={e.subspeciesIds.length ? "subspecies" : undefined}
+        >
           <Heading
             title={e.subspeciesIds.length ? "亚种对比" : "关联对比"}
             en="Compare"

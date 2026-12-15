@@ -1,4 +1,4 @@
-import { make, bio, arth, chord, rank } from "./seed";
+import { make, bio, animal, arth, chord, plant, rank } from "./seed";
 const fossil = make("fossils", "fossil");
 // 年代窗口为代表性化石层位或相近年代，不能等同于所有化石的精确首末出现时间。
 export const additionalFossils = [
@@ -663,6 +663,586 @@ export const additionalFossils = [
     refs: [
       ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
       ["文献索引 · Smilodon", "https://en.wikipedia.org/wiki/Smilodon"],
+    ],
+  }),
+  fossil({
+    id: "dickinsonia",
+    name: "狄更逊水母",
+    aliases: ["狄更逊虫", "Dickinsonia"],
+    en: "Dickinsonia costata",
+    tax: {
+      era: rank("新元古代/Neoproterozoic"),
+      period: rank("埃迪卡拉纪/Ediacaran"),
+      epoch: rank("晚埃迪卡拉期/Late Ediacaran"),
+      ...bio(
+        animal +
+          "|前分节动物门/Proarticulata|双对称纲/Dipleurozoa|未定目/Unspecified|狄更逊科/Dickinsoniidae|狄更逊属/Dickinsonia|狄更逊水母/Dickinsonia costata",
+      ),
+    },
+    area: ["澳大利亚弗林德斯山脉、俄罗斯白海沿岸", "浅海微生物席海底", "埃迪卡拉砂岩"],
+    text: [
+      "寒武纪生命大爆发前夜的软体扁平生物，体表如绗缝被面般左右错位排列着规则肋条。",
+      "尽管中文惯称“水母”，它并无现代水母的伞盖与触手。2018 年在化石有机膜中检出胆固醇类分子，为将其归入早期动物界提供了关键化学证据。",
+    ],
+    spec: {
+      年代: [560, 550],
+      地层: "埃迪卡拉段砂岩与白海黏土层",
+      保存类型: "砂岩底面软体印痕",
+      古生态: "匍匐于浅海微生物席表面吸收营养",
+      形态: "椭圆形扁平体，沿中轴呈滑移对称分节",
+    },
+    profile: {
+      辨识要点: "椭圆形绗缝状体节，呈左右错位滑移对称",
+      地质时期: "埃迪卡拉纪",
+      保存方式: "砂岩底面软体印痕",
+    },
+    similar: ["opabinia", "trilobite"],
+    photos: [[0, "标本", "砂岩上的狄更逊水母印痕"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Dickinsonia", "https://en.wikipedia.org/wiki/Dickinsonia"],
+    ],
+  }),
+  fossil({
+    id: "ammonite",
+    name: "普通指菊石",
+    aliases: ["菊石", "指菊石", "Dactylioceras"],
+    en: "Dactylioceras commune",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("侏罗纪/Jurassic"),
+      epoch: rank("早侏罗世/Early Jurassic"),
+      ...bio(
+        animal +
+          "|软体动物门/Mollusca|头足纲/Cephalopoda|菊石目/Ammonitida|指菊石科/Dactylioceratidae|指菊石属/Dactylioceras|普通指菊石/Dactylioceras commune",
+      ),
+    },
+    area: ["英国约克郡、德国霍尔茨马登、全球中生代海相地层", "浅海陆棚水体", "早侏罗统惠特比页岩"],
+    text: [
+      "紧密盘卷的平面螺旋壳上布满细密分叉肋纹，是中生代海洋最具代表性的标准化石之一。",
+      "菊石演化迅速、分布广泛，不同种属的壳形与复杂缝合线能把海相地层年代精确标定到百万年级，并在白垩纪末大灭绝中彻底退出历史舞台。",
+    ],
+    spec: {
+      年代: [183, 174],
+      地层: "惠特比泥岩组（托阿尔阶）",
+      保存类型: "钙化或黄铁矿化外壳实体",
+      古生态: "中上层浅海游泳捕食小型无脊椎动物",
+      形态: "外卷平面螺旋壳，壳面具密集分叉放射肋",
+    },
+    profile: {
+      辨识要点: "平面紧密螺旋壳与细密分叉放射肋",
+      地质时期: "侏罗纪",
+      保存方式: "外壳实体化石",
+    },
+    similar: ["ichthyosaurus", "trilobite"],
+    photos: [[0, "标本", "早侏罗世指菊石螺旋壳标本"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Dactylioceras", "https://en.wikipedia.org/wiki/Dactylioceras"],
+    ],
+  }),
+  fossil({
+    id: "tiktaalik",
+    name: "玫瑰提塔利克鱼",
+    aliases: ["提塔利克鱼", "鱼足动物", "Tiktaalik"],
+    en: "Tiktaalik roseae",
+    tax: {
+      era: rank("古生代/Paleozoic"),
+      period: rank("泥盆纪/Devonian"),
+      epoch: rank("晚泥盆世/Late Devonian"),
+      ...bio(
+        chord +
+          "|肉鳍鱼纲/Sarcopterygii|希望螈目/Elpistostegalia|希望螈科/Elpistostegidae|提塔利克鱼属/Tiktaalik|玫瑰提塔利克鱼/Tiktaalik roseae",
+      ),
+    },
+    area: ["加拿大努纳武特埃尔斯米尔岛", "热带浅水河道与泛滥平原", "弗拉姆组砂岩"],
+    text: [
+      "既有鱼类的鳃、鳞片与鳍条，又长出可独立转动的颈部和带腕关节的胸鳍，定格了脊椎动物从水走向陆地的关键瞬间。",
+      "扁平如鳄鱼的头骨与头顶双眼便于它在泥盆纪浅水中探头呼吸并伏击猎物，强壮胸鳍则能支撑身体在泥滩或浅滩移动。",
+    ],
+    spec: {
+      年代: [375, 375],
+      地层: "弗拉姆组（Fram Formation）",
+      保存类型: "三维保存头骨、肩带与胸鳍骨骼",
+      古生态: "低氧浅水河漫滩捕食者",
+      形态: "扁平三角头骨、活动颈部与含腕骨结构的肉质胸鳍",
+    },
+    profile: {
+      辨识要点: "鱼鳍中出现腕关节与可转动颈部的过渡形态",
+      地质时期: "泥盆纪",
+      保存方式: "三维骨骼化石",
+    },
+    similar: ["dunkleosteus", "mesosaurus"],
+    photos: [[0, "标本", "玫瑰提塔利克鱼头骨与前躯复原模型"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Tiktaalik", "https://en.wikipedia.org/wiki/Tiktaalik"],
+    ],
+  }),
+  fossil({
+    id: "dimetrodon",
+    name: "异齿龙",
+    aliases: ["长棘龙", "二叠纪帆背兽", "Dimetrodon"],
+    en: "Dimetrodon incisivum",
+    tax: {
+      era: rank("古生代/Paleozoic"),
+      period: rank("二叠纪/Permian"),
+      epoch: rank("早二叠世/Early Permian"),
+      ...bio(
+        chord +
+          "|合弓纲/Synapsida|盘龙目/Pelycosauria|楔齿龙科/Sphenacodontidae|异齿龙属/Dimetrodon|异齿龙/Dimetrodon incisivum",
+      ),
+    },
+    area: ["美国得克萨斯与俄克拉荷马、德国", "内陆河流与泛滥平原", "红层陆相沉积"],
+    text: [
+      "背部高耸的骨质神经棘帆极具辨识度，但它并非恐龙，而是生活在恐龙出现前约四千万年的早期合弓纲动物。",
+      "上颌分化出尖锐犬齿状大牙与细密切齿，是陆地早期顶级掠食者。从系统发育来看，异齿龙与哺乳动物的亲缘关系远比与恐龙更近。",
+    ],
+    spec: {
+      年代: [295, 272],
+      地层: "得克萨斯红层（早二叠统）",
+      保存类型: "较完整装架骨骼与神经棘",
+      古生态: "早二叠世陆地与河岸顶级掠食者",
+      形态: "极长背帆神经棘、异型分化牙齿、四肢外展",
+    },
+    profile: {
+      辨识要点: "高大神经棘背帆与分化犬齿，属合弓纲而非恐龙",
+      地质时期: "二叠纪",
+      保存方式: "骨骼装架",
+    },
+    similar: ["mesosaurus", "stegosaurus"],
+    photos: [[0, "标本", "异齿龙骨骼装架标本"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Dimetrodon", "https://en.wikipedia.org/wiki/Dimetrodon"],
+    ],
+  }),
+  fossil({
+    id: "lepidodendron",
+    name: "鳞木",
+    aliases: ["鳞皮木", "Lepidodendron"],
+    en: "Lepidodendron",
+    tax: {
+      era: rank("古生代/Paleozoic"),
+      period: rank("石炭纪/Carboniferous"),
+      epoch: rank("晚石炭世/Late Carboniferous"),
+      ...bio(
+        plant +
+          "|石松门/Lycopodiophyta|石松纲/Lycopodiopsida|鳞木目/Lepidodendrales|鳞木科/Lepidodendraceae|鳞木属/Lepidodendron|鳞木/Lepidodendron",
+      ),
+    },
+    area: ["欧洲、北美洲、中国华北煤田", "热带沼泽成煤森林", "石炭系含煤页岩与砂岩"],
+    text: [
+      "树干表面密布斜菱形叶座印痕，宛如巨蟒鳞片，是石炭纪沼泽森林里高达三十余米的乔木状石松植物。",
+      "鳞木一生只在生命末期于顶端分叉并结出孢子囊穗，随后迅速枯死倒伏在缺氧沼泽中。大量遗骸埋藏压实，构成了今天世界主要优质煤层的重要原料。",
+    ],
+    spec: {
+      年代: [359, 299],
+      地层: "石炭系含煤地层",
+      保存类型: "树皮叶座印痕与碳化压型化石",
+      古生态: "热带淡水沼泽高大乔木，石炭纪主要成煤植物",
+      形态: "直立无侧枝高大树干，表皮密布螺旋排列菱形叶座",
+    },
+    profile: {
+      辨识要点: "螺旋排列的菱形鳞片状叶座印痕",
+      地质时期: "石炭纪",
+      保存方式: "树皮印痕与压型",
+    },
+    similar: ["meganeura"],
+    photos: [[0, "插图", "石炭纪鳞木复原形态与树干特征"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Lepidodendron", "https://en.wikipedia.org/wiki/Lepidodendron"],
+    ],
+  }),
+  fossil({
+    id: "crinoid",
+    name: "细柄海百合",
+    aliases: ["海百合化石", "Seirocrinus"],
+    en: "Seirocrinus subangularis",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("侏罗纪/Jurassic"),
+      epoch: rank("早侏罗世/Early Jurassic"),
+      ...bio(
+        animal +
+          "|棘皮动物门/Echinodermata|海百合纲/Crinoidea|等节海百合目/Isocrinida|五角海百合科/Pentacrinitidae|细柄海百合属/Seirocrinus|细柄海百合/Seirocrinus subangularis",
+      ),
+    },
+    area: ["德国霍尔茨马登、英国多塞特", "早侏罗世开阔表层海", "波西多尼亚页岩"],
+    text: [
+      "如盛放百合般的羽状腕冠连接着长达数米的细长茎干，实则是与海星、海胆同门的棘皮动物。",
+      "早侏罗世的细柄海百合常成群附着在漂浮的远古沉木上随洋流漂泊，当沉木吸水坠入缺氧海底泥浆时，整片壮观的群体得以完整保存成巨幅化石板。",
+    ],
+    spec: {
+      年代: [183, 174],
+      地层: "波西多尼亚油页岩（Posidonia Shale）",
+      保存类型: "钙化与黄铁矿化群体骨骼大板",
+      古生态: "附着于漂浮沉木的滤食性海洋棘皮动物",
+      形态: "细长五角星横截面茎节与繁茂分叉羽状腕冠",
+    },
+    profile: {
+      辨识要点: "长茎干与繁茂羽状腕冠，属海洋棘皮动物而非植物",
+      地质时期: "侏罗纪",
+      保存方式: "群体骨骼大板",
+    },
+    similar: ["ammonite", "ichthyosaurus"],
+    photos: [[0, "标本", "早侏罗世细柄海百合群体化石大板"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Seirocrinus", "https://en.wikipedia.org/wiki/Seirocrinus"],
+    ],
+  }),
+  fossil({
+    id: "sinosauropteryx",
+    name: "中华龙鸟",
+    aliases: ["原始中华龙鸟", "Sinosauropteryx"],
+    en: "Sinosauropteryx prima",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("白垩纪/Cretaceous"),
+      epoch: rank("早白垩世/Early Cretaceous"),
+      ...bio(
+        chord +
+          "|爬行纲/Reptilia|蜥臀目/Saurischia|美颌龙科/Compsognathidae|中华龙鸟属/Sinosauropteryx|中华龙鸟/Sinosauropteryx prima",
+      ),
+    },
+    area: ["中国辽宁北票四合屯", "早白垩世湖泊岸边森林", "义县组火山凝灰质页岩"],
+    text: [
+      "人类首次在非鸟恐龙化石中发现的原始丝状羽毛印痕，尾巴极长，并保留着清晰的深浅环纹。",
+      "通过电镜分析化石中的黑素体，古生物学家复原出它曾拥有红褐色背部、浅色腹部与类似浣熊的环纹长尾，成为恐龙向鸟类演化的里程碑式证据。",
+    ],
+    spec: {
+      年代: [125, 122],
+      地层: "义县组（热河生物群）",
+      保存类型: "近完整压型骨骼及原始丝状羽毛印痕",
+      古生态: "陆地敏捷小型肉食恐龙，捕食蜥蜴与小型哺乳动物",
+      形态: "前肢短小、超长尾巴，脊背与尾部覆盖丝状绒羽",
+    },
+    profile: {
+      辨识要点: "首只确证带丝状羽毛的非鸟恐龙，具红白环纹长尾",
+      地质时期: "白垩纪",
+      保存方式: "压型骨骼与羽毛印痕",
+    },
+    similar: ["archaeopteryx", "coelophysis"],
+    photos: [[0, "标本", "保存丝状羽毛与环纹尾痕的中华龙鸟化石"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      [
+        "文献索引 · Sinosauropteryx",
+        "https://en.wikipedia.org/wiki/Sinosauropteryx",
+      ],
+    ],
+  }),
+  fossil({
+    id: "pteranodon",
+    name: "无齿翼龙",
+    aliases: ["长头无齿翼龙", "Pteranodon"],
+    en: "Pteranodon longiceps",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("白垩纪/Cretaceous"),
+      epoch: rank("晚白垩世/Late Cretaceous"),
+      ...bio(
+        chord +
+          "|爬行纲/Reptilia|翼龙目/Pterosauria|无齿翼龙科/Pteranodontidae|无齿翼龙属/Pteranodon|无齿翼龙/Pteranodon longiceps",
+      ),
+    },
+    area: ["美国堪萨斯、南达科他与怀俄明", "晚白垩世西部内陆海道上空", "尼奥布拉拉白垩层"],
+    text: [
+      "脑后向后斜伸的标志性骨质头冠与细长无齿的尖喙构成剪影，展翼超过六米。",
+      "翼龙属于与恐龙并列的飞行爬行动物而非恐龙。无齿翼龙高度适应远海滑翔，常在内陆海道上空借助上升气流巡航并俯冲捕食表层鱼类。",
+    ],
+    spec: {
+      年代: [86, 84.5],
+      地层: "尼奥布拉拉组（Niobrara Formation）",
+      保存类型: "中空轻质骨骼与头骨标本",
+      古生态: "远海滑翔食鱼性大型飞行爬行动物",
+      形态: "极长无齿尖喙、后伸头冠、极度延长的第四指翼骨",
+    },
+    profile: {
+      辨识要点: "后伸骨质头冠与细长无齿尖喙，展翼达 6–7 米",
+      地质时期: "白垩纪",
+      保存方式: "中空轻质骨骼",
+    },
+    similar: ["archaeopteryx", "rex"],
+    photos: [[0, "标本", "无齿翼龙展翼装架标本"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Pteranodon", "https://en.wikipedia.org/wiki/Pteranodon"],
+    ],
+  }),
+  fossil({
+    id: "mosasaurus",
+    name: "霍夫曼沧龙",
+    aliases: ["沧龙", "莫萨龙", "Mosasaurus"],
+    en: "Mosasaurus hoffmannii",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("白垩纪/Cretaceous"),
+      epoch: rank("晚白垩世/Late Cretaceous"),
+      ...bio(
+        chord +
+          "|爬行纲/Reptilia|有鳞目/Squamata|沧龙科/Mosasauridae|沧龙属/Mosasaurus|霍夫曼沧龙/Mosasaurus hoffmannii",
+      ),
+    },
+    area: ["荷兰马斯特里赫特、比利时、北美与摩洛哥", "晚白垩世浅海与远洋", "马斯特里赫特阶白垩层"],
+    text: [
+      "体长可达十余米的晚白垩世海洋终极掠食者，腭部还长有第二排倒钩状翼骨齿，牢牢锁住挣扎的猎物。",
+      "18 世纪在荷兰默兹河畔发现的沧龙头骨促使居维叶确立了“物种灭绝”概念。它并非恐龙，而是与现代巨蜥和蛇类亲缘极近的巨型海生有鳞类。",
+    ],
+    spec: {
+      年代: [72, 66],
+      地层: "马斯特里赫特组白垩岩",
+      保存类型: "完整头骨、锥形牙齿与脊椎骨骼",
+      古生态: "白垩纪末期全球海洋顶级掠食者",
+      形态: "双排齿强壮颌骨、桨状四肢与侧扁推进尾",
+    },
+    profile: {
+      辨识要点: "强壮颌骨配腭部翼骨齿，属海生有鳞类而非恐龙",
+      地质时期: "白垩纪",
+      保存方式: "骨骼与头骨化石",
+    },
+    similar: ["ichthyosaurus", "megalodon"],
+    photos: [[0, "标本", "霍夫曼沧龙完整骨骼装架"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Mosasaurus", "https://en.wikipedia.org/wiki/Mosasaurus"],
+    ],
+  }),
+  fossil({
+    id: "glossopteris",
+    name: "舌羊齿",
+    aliases: ["舌羊齿属", "Glossopteris"],
+    en: "Glossopteris",
+    tax: {
+      era: rank("古生代/Paleozoic"),
+      period: rank("二叠纪/Permian"),
+      epoch: rank("二叠纪中晚期/Middle–Late Permian"),
+      ...bio(
+        plant +
+          "|种子蕨门/Pteridospermatophyta|舌羊齿纲/Glossopteridopsida|舌羊齿目/Glossopteridales|舌羊齿科/Glossopteridaceae|舌羊齿属/Glossopteris|舌羊齿/Glossopteris",
+      ),
+    },
+    area: ["南极洲、澳大利亚、印度、南非、南美洲", "高纬度温凉湿地与沼泽", "冈瓦纳含煤岩系"],
+    text: [
+      "宽大如舌的叶片具粗壮中脉与细密网状侧脉，广泛埋藏在今天相隔万里重洋的五大南半球板块中。",
+      "舌羊齿的种子厚重，无法跨越大洋飘散。它在南美、非洲、印度、澳洲与南极洲的同步出现，成为魏格纳提出“大陆漂移学说”与冈瓦纳古陆存在最有力的古生物铁证之一。",
+    ],
+    spec: {
+      年代: [299, 252],
+      地层: "冈瓦纳超级大陆二叠系含煤地层",
+      保存类型: "叶片碳化压型与印痕化石",
+      古生态: "高纬度温凉湿地落叶乔木，二叠纪南方主要成煤植物",
+      形态: "舌状至披针形单叶，具明显中脉及网状结脉",
+    },
+    profile: {
+      辨识要点: "舌状叶片配粗中脉与网状脉，大陆漂移关键证据",
+      地质时期: "二叠纪",
+      保存方式: "叶片压型与印痕",
+    },
+    similar: ["lepidodendron", "mesosaurus"],
+    photos: [[0, "标本", "二叠纪舌羊齿叶片印痕化石"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Glossopteris", "https://en.wikipedia.org/wiki/Glossopteris"],
+    ],
+  }),
+  fossil({
+    id: "amber",
+    name: "波罗的海琥珀",
+    aliases: ["琥珀", "树脂化石", "Baltic Amber"],
+    en: "Baltic Amber (Succinite)",
+    tax: {
+      era: rank("新生代/Cenozoic"),
+      period: rank("古近纪/Paleogene"),
+      epoch: rank("始新世/Eocene"),
+      ...bio(
+        plant +
+          "|裸子植物门/Pinophyta|松柏纲/Pinopsida|松柏目/Pinales|金松科/Sciadopityaceae|古琥珀树属/Succinifera|波罗的海琥珀/Succinite",
+      ),
+    },
+    area: ["波罗的海沿岸（波兰、立陶宛、加里宁格勒）", "始新世暖温带针叶林", "桑比亚半岛蓝土层"],
+    text: [
+      "蜜黄至金橙色的透明化石树脂在紫外光下泛着柔和微光，常将四千万年前的蚊蝇、花瓣与蛛丝封存在立体瞬间里。",
+      "远古松柏类树木渗出的树脂经历数千万年埋藏聚合与挥发失水，硬化为稳定的有机高分子化石。它是古生物学中唯一能以近乎三维原貌保存微小生物纤毛与气管的特异埋藏介质。",
+    ],
+    spec: {
+      年代: [44, 40],
+      地层: "始新统海绿石蓝土层（Blue Earth）",
+      保存类型: "石化天然树脂（常含三维生物包裹体）",
+      古生态: "始新世北欧湿润松柏森林分泌物，记录微型森林生态",
+      形态: "蜜黄至褐红透明或半透明块体，轻质温润、摩擦带静电",
+    },
+    profile: {
+      辨识要点: "轻质透明化石树脂，可三维封存昆虫与植物包裹体",
+      地质时期: "古近纪",
+      保存方式: "石化树脂包裹",
+    },
+    similar: ["lepidodendron", "darwinius"],
+    photos: [[0, "标本", "蜜黄色波罗的海琥珀原石标本"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Baltic amber", "https://en.wikipedia.org/wiki/Baltic_amber"],
+    ],
+  }),
+  fossil({
+    id: "plesiosaurus",
+    name: "长颈蛇颈龙",
+    aliases: ["蛇颈龙", "Plesiosaurus"],
+    en: "Plesiosaurus dolichodeirus",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("侏罗纪/Jurassic"),
+      epoch: rank("早侏罗世/Early Jurassic"),
+      ...bio(
+        chord +
+          "|爬行纲/Reptilia|蛇颈龙目/Plesiosauria|蛇颈龙科/Plesiosauridae|蛇颈龙属/Plesiosaurus|长颈蛇颈龙/Plesiosaurus dolichodeirus",
+      ),
+    },
+    area: ["英国多塞特莱姆里吉斯", "早侏罗世陆棚浅海", "蓝里阿斯泥灰岩"],
+    text: [
+      "细长如蛇的颈部顶着小巧头骨，宽扁身躯两侧伸出两对近乎等长的翼状巨鳍，宛如在海中“飞翔”。",
+      "1823 年由著名化石猎人玛丽·安宁发现首个完整骨架，成为最早被科学命名的大型海生爬行动物之一。它以四鳍交替拍打推进，专门潜近鱼群与菊石捕食。",
+    ],
+    spec: {
+      年代: [199, 175],
+      地层: "蓝里阿斯组（Blue Lias）",
+      保存类型: "完整关节相连骨骼板",
+      古生态: "早侏罗世浅海四鳍水下飞行捕食者",
+      形态: "小头、超长颈椎、宽阔桶状躯干与两对等长桨鳍",
+    },
+    profile: {
+      辨识要点: "超长颈部与两对近等长水下翼状桨鳍",
+      地质时期: "侏罗纪",
+      保存方式: "完整骨骼化石",
+    },
+    similar: ["ichthyosaurus", "mosasaurus"],
+    photos: [[0, "标本", "伦敦自然史博物馆藏长颈蛇颈龙完整骨架"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Plesiosaurus", "https://en.wikipedia.org/wiki/Plesiosaurus"],
+    ],
+  }),
+  fossil({
+    id: "velociraptor",
+    name: "蒙古伶盗龙",
+    aliases: ["伶盗龙", "迅猛龙", "Velociraptor"],
+    en: "Velociraptor mongoliensis",
+    tax: {
+      era: rank("中生代/Mesozoic"),
+      period: rank("白垩纪/Cretaceous"),
+      epoch: rank("晚白垩世/Late Cretaceous"),
+      ...bio(
+        chord +
+          "|爬行纲/Reptilia|蜥臀目/Saurischia|驰龙科/Dromaeosauridae|伶盗龙属/Velociraptor|蒙古伶盗龙/Velociraptor mongoliensis",
+      ),
+    },
+    area: ["蒙古国戈壁沙漠、中国内蒙古", "晚白垩世干旱沙丘与绿洲", "德加多克塔组红砂岩"],
+    text: [
+      "真实体型仅如大型火鸡般高挑轻盈，后足第二趾高翘着镰刀状利爪，前臂尺骨留有确凿的羽茎瘤痕迹。",
+      "影视作品常将其放大成两米巨兽，实际上成年蒙古伶盗龙全长约两米（其中大半是硬直平衡尾），体表披羽，蒙古著名的“格斗恐龙”标本定格了它与原角龙搏斗瞬间被沙暴掩埋的一幕。",
+    ],
+    spec: {
+      年代: [75, 71],
+      地层: "德加多克塔组（Djadokhta Formation）",
+      保存类型: "三维保存头骨与完整骨骼",
+      古生态: "沙漠绿洲敏捷披羽小型肉食恐龙",
+      形态: "狭长微翘吻部、尺骨羽茎瘤、后足镰刀状第二趾爪",
+    },
+    profile: {
+      辨识要点: "火鸡级轻盈体型、后足镰刀爪与前臂羽茎瘤",
+      地质时期: "白垩纪",
+      保存方式: "三维完整骨骼",
+    },
+    similar: ["sinosauropteryx", "rex"],
+    photos: [[0, "标本", "蒙古伶盗龙完整骨骼装架"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Velociraptor", "https://en.wikipedia.org/wiki/Velociraptor"],
+    ],
+  }),
+  fossil({
+    id: "paraceratherium",
+    name: "巨犀",
+    aliases: ["准噶尔巨犀", "印支巨犀", "Paraceratherium"],
+    en: "Paraceratherium",
+    tax: {
+      era: rank("新生代/Cenozoic"),
+      period: rank("古近纪/Paleogene"),
+      epoch: rank("渐新世/Oligocene"),
+      ...bio(
+        chord +
+          "|哺乳纲/Mammalia|奇蹄目/Perissodactyla|巨犀科/Paraceratheriidae|巨犀属/Paraceratherium|巨犀/Paraceratherium",
+      ),
+    },
+    area: ["中国新疆与甘肃、蒙古、哈萨克斯坦、巴基斯坦", "渐新世开阔疏林与河谷", "亚洲陆相渐新统红层"],
+    text: [
+      "肩高近五米、体重可达十五至二十吨，是地球生命史上已知体型最庞大的陆生哺乳动物。",
+      "巨犀虽与现代犀牛同属奇蹄目，鼻端却不长角，反而演化出修长颈项与下垂上唇，像远古巨型长颈鹿般采食高大树冠嫩叶，是渐新世亚洲大陆最具代表性的巨兽。",
+    ],
+    spec: {
+      年代: [34, 23],
+      地层: "亚洲渐新统陆相碎屑岩",
+      保存类型: "巨型头骨、颈椎与柱状四肢骨",
+      古生态: "渐新世亚洲疏林树冠层巨型植食哺乳动物",
+      形态: "无鼻角长头骨、修长颈部与粗壮柱状三趾四肢",
+    },
+    profile: {
+      辨识要点: "史上最大陆生哺乳动物，无角长颈、肩高近 5 米",
+      地质时期: "古近纪",
+      保存方式: "巨型骨骼装架",
+    },
+    similar: ["mammoth", "diplodocus"],
+    photos: [[0, "标本", "巨犀完整装架骨骼标本"]],
+    refs: [
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      [
+        "文献索引 · Paraceratherium",
+        "https://en.wikipedia.org/wiki/Paraceratherium",
+      ],
+    ],
+  }),
+  fossil({
+    id: "hallucigenia",
+    name: "怪诞虫",
+    aliases: ["微网虫近亲", "Hallucigenia"],
+    en: "Hallucigenia sparsa",
+    tax: {
+      era: rank("古生代/Paleozoic"),
+      period: rank("寒武纪/Cambrian"),
+      epoch: rank("苗岭世/Miaolingian"),
+      ...bio(
+        animal +
+          "|叶足动物门/Lobopodia|异虫纲/Xenusia|怪诞虫目/Hallucigeniida|怪诞虫科/Hallucigeniidae|怪诞虫属/Hallucigenia|怪诞虫/Hallucigenia sparsa",
+      ),
+    },
+    area: ["加拿大伯吉斯页岩、中国云南澄江", "寒武纪海底泥面", "伯吉斯页岩"],
+    text: [
+      "细小如火柴棍的躯干背负成对尖锐长刺、腹面长着柔软爪足，最初竟被古生物学家上下倒置、头尾颠倒地复原了十余年。",
+      "直到在中国云南澄江发现亲缘物种并结合高倍电镜观察到一对微眼与口环，人类才真正看清它的正反面；它与现代有爪动物（天鹅绒虫）和节肢动物的起源密切相关。",
+    ],
+    spec: {
+      年代: [508, 505],
+      地层: "伯吉斯页岩（Burgess Shale）",
+      保存类型: "碳质软体压型与背刺标本",
+      古生态: "寒武纪海底爬行食腐或摄食海绵的小型叶足动物",
+      形态: "体长仅 1–5 厘米，背部成对防御长刺，腹面具带爪软足",
+    },
+    profile: {
+      辨识要点: "背生七对尖锐防御长刺、腹具柔软叶足，曾被上下颠倒复原",
+      地质时期: "寒武纪",
+      保存方式: "碳质软体压型",
+    },
+    similar: ["opabinia", "anomalocaris"],
+    photos: [[0, "标本", "史密森尼藏怪诞虫化石标本"]],
+    refs: [
+      [
+        "皇家安大略博物馆 · 怪诞虫",
+        "https://burgess-shale.rom.on.ca/fossils/hallucigenia-sparsa/",
+      ],
+      ["国际地层委员会 · 年代表", "https://stratigraphy.org/chart"],
+      ["文献索引 · Hallucigenia", "https://en.wikipedia.org/wiki/Hallucigenia"],
     ],
   }),
 ];

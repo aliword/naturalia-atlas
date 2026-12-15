@@ -1,5 +1,10 @@
 import type { Channel, Entry } from "../types/naturalia";
-import { byId, unique } from "../data";
+import {
+  byId,
+  hasLocalParent,
+  isSubspecies,
+  unique,
+} from "../data";
 import {
   browse,
   isSpecies,
@@ -105,7 +110,15 @@ export default function Explore({ fav = false }: { fav?: boolean }) {
             (!tax || pathOf(e).some(([k, r]) => rankKey(k, r) === tax)),
         )
       : [];
-  const combined = unique([...local, ...available]).filter(passes);
+  const showAllSub =
+    fav || !!get("suball") || !!q || !!tax || !!node;
+  const unfiltered = unique([...local, ...available]).filter(passes);
+  const foldedCount = showAllSub
+    ? 0
+    : unfiltered.filter(hasLocalParent).length;
+  const combined = showAllSub
+    ? unfiltered
+    : unfiltered.filter((e) => !hasLocalParent(e));
   const localPage = Math.min(
     Math.max(1, Math.ceil(combined.length / 72)),
     Math.max(1, parseInt(get("batch")) || 1),
@@ -218,6 +231,18 @@ export default function Explore({ fav = false }: { fav?: boolean }) {
               />{" "}
               仅含亚种对比
             </label>
+            {!fav && (
+              <label>
+                <input
+                  type="checkbox"
+                  checked={!!get("suball")}
+                  onChange={(ev) =>
+                    put("suball", ev.target.checked ? "1" : "")
+                  }
+                />{" "}
+                显示亚种
+              </label>
+            )}
             {tax && (
               <button
                 className="tag flex items-center"
@@ -297,6 +322,9 @@ export default function Explore({ fav = false }: { fav?: boolean }) {
             </button>
             <span>
               {enabled ? "本页合并后" : "共"} {combined.length} 条
+              {foldedCount > 0 && (
+                <small>（已折叠 {foldedCount} 个亚种）</small>
+              )}
             </span>
             <button
               aria-label="画册视图"
@@ -352,6 +380,10 @@ export default function Explore({ fav = false }: { fav?: boolean }) {
                         <Link className="link" to={dossier(e)}>
                           {e.nameZh}
                         </Link>
+                        {e.subspeciesIds.length > 0 && (
+                          <small>（含 {e.subspeciesIds.length} 亚种）</small>
+                        )}
+                        {isSubspecies(e) && <small>（亚种）</small>}
                       </td>
                       <td>
                         <i>{e.scientificName}</i>

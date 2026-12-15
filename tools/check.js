@@ -17,8 +17,10 @@ await page.getByRole('searchbox').or(page.getByRole('textbox')).first().fill(q)
 await page.locator('.suggest a[href="/entry/'+id+'"]').waitFor({timeout:1500})
 }
 await open('/explore')
+verify(await page.locator('.card a').count()===94,'primary entry count')
+await page.getByLabel('显示亚种').check()
 const links=await page.locator('.card a').evaluateAll(list=>list.map(a=>a.getAttribute('href')))
-verify(links.length===62,'entry count')
+verify(links.length===98,'entry count')
 for(const link of links){
 await open(link)
 await page.locator('.stage .ready').waitFor({timeout:3000})

@@ -33,6 +33,16 @@ export const entries: Entry[] = [
 export const byId: Record<string, Entry> = Object.fromEntries(
   entries.map((e) => [e.id, e]),
 );
+const parentBySubId = new Map<string, Entry>();
+for (const e of entries)
+  for (const subId of e.subspeciesIds) parentBySubId.set(subId, e);
+export const isSubspecies = (e: Entry) =>
+  e.kind === "online"
+    ? e.online.rank === "subspecies"
+    : "subspecies" in e.taxonomy && !!e.taxonomy.subspecies;
+export const parentSpeciesOf = (e: Entry) => parentBySubId.get(e.id);
+export const hasLocalParent = (e: Entry) => parentBySubId.has(e.id);
+export const primaryEntries = entries.filter((e) => !hasLocalParent(e));
 export const pathOf = (e: Entry) =>
   Object.entries(e.taxonomy).filter(([, r]) => r.latin !== "Unspecified") as [
     string,

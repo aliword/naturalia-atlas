@@ -11,7 +11,7 @@ import {
 } from "react-router-dom";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Shuffle, Bookmark, Menu, X } from "lucide-react";
-import { entries, dossier } from "./data";
+import { entries, primaryEntries, dossier } from "./data";
 import { Shelf } from "./components/common";
 import { Home } from "./pages/Home";
 import { Loading } from "./components/Global";
@@ -138,7 +138,11 @@ function App() {
       <footer>
         <div className="wrap flex justify-between gap-4 flex-wrap">
           <Link to="/">万象博物志 · NATURALIA ATLAS</Link>
-          <span>4 大领域　14 个频道　{entries.length} 条馆藏</span>
+          <span>
+            4 大领域　14 个频道　{primaryEntries.length} 项主馆藏（含{" "}
+            {entries.length - primaryEntries.length} 个亚种，共 {entries.length}{" "}
+            条）
+          </span>
         </div>
         <div className="wrap mt-3">
           <a href="/credits.html">图片署名 ↗</a>　个人自然图鉴 · 封面为 AI

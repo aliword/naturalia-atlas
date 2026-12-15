@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, ArrowRight, ChevronRight } from "lucide-react";
 import { channels, domains } from "../data/channels";
-import { entries } from "../data";
+import { entries, hasLocalParent } from "../data";
 import type { Channel, Domain } from "../types/naturalia";
 import { Finder, Heading } from "../components/common";
 export function Home({ children }: { children: ReactNode }) {
@@ -133,6 +133,9 @@ export function Home({ children }: { children: ReactNode }) {
                     .filter((c) => channels[c][0] === k)
                     .map((c) => {
                       const [, zh, en, col, Icon] = channels[c];
+                      const items = entries.filter((e) => e.channel === c);
+                      const subs = items.filter(hasLocalParent).length;
+                      const mainCount = items.length - subs;
                       return (
                         <Link key={c} to={"/explore?channel=" + c}>
                           <Icon color={col} size={23} />
@@ -141,7 +144,9 @@ export function Home({ children }: { children: ReactNode }) {
                             <i>{en}</i>
                           </div>
                           <small>
-                            {entries.filter((e) => e.channel === c).length} 条
+                            {subs
+                              ? mainCount + " 种 · " + subs + " 亚种"
+                              : items.length + " 条"}
                           </small>
                         </Link>
                       );

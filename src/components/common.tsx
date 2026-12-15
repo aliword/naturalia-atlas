@@ -4,7 +4,13 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Search, ArrowRight, Bookmark, X, Leaf } from "lucide-react";
 import type { Entry, Plate } from "../types/naturalia";
-import { dossier, entries, matches } from "../data";
+import {
+  dossier,
+  entries,
+  isSubspecies,
+  matches,
+  parentSpeciesOf,
+} from "../data";
 import { status, displayChannels } from "../data/channels";
 export const Shelf = createContext<{
   saved: string[];
@@ -157,6 +163,7 @@ export function Finder({
   );
 }
 export function Card({ e }: { e: Entry }) {
+  const parent = parentSpeciesOf(e);
   return (
     <article className="card">
       <Link to={dossier(e)}>
@@ -171,6 +178,17 @@ export function Card({ e }: { e: Entry }) {
             >
               {displayChannels[e.channel][1]}
             </span>
+            {e.subspeciesIds.length > 0 && (
+              <span className="tag">含 {e.subspeciesIds.length} 亚种</span>
+            )}
+            {isSubspecies(e) && (
+              <span
+                className="tag"
+                title={parent ? "隶属物种 · " + parent.nameZh : undefined}
+              >
+                {parent ? parent.nameZh + " · 亚种" : "亚种"}
+              </span>
+            )}
             <Badge e={e} />
             {e.kind === "online" && <span className="tag">iNaturalist</span>}
             {e.safetyWarning.level !== "none" && (
